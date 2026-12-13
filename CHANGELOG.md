@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.1 (Next)
+
+- Your contribution here.
+
 ## 0.2.0 (2026/12/13)
 
 - [#27](https://github.com/dblock/actions-tunnel/pull/27): Made the release test independent of the real changelog, so that the release can run the tests after it opens the next version - [@dblock](https://github.com/dblock).

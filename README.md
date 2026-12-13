@@ -70,7 +70,7 @@ This workflow starts a web server in one job and fetches a page from it in anoth
          id-token: write
        steps:
          - run: nohup python3 -m http.server 8000 --bind 127.0.0.1 > server.log 2>&1 &
-         - uses: dblock/actions-tunnel/host@6b26a5a55bdffb59eb96013ae31bccd35e71949b # v0.1.0
+         - uses: dblock/actions-tunnel/host@156a43a7335db1c27ec31a084182f81698ca1cb8 # v0.2.0
            with:
              services: web=8000
              workers: 1
@@ -81,7 +81,7 @@ This workflow starts a web server in one job and fetches a page from it in anoth
          id-token: write
        steps:
          - id: tunnel
-           uses: dblock/actions-tunnel/work@6b26a5a55bdffb59eb96013ae31bccd35e71949b # v0.1.0
+           uses: dblock/actions-tunnel/work@156a43a7335db1c27ec31a084182f81698ca1cb8 # v0.2.0
          - run: curl --silent http://127.0.0.1:${{ fromJSON(steps.tunnel.outputs.ports).web }}/
    ```
 
