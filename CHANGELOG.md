@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.1.0 (Next)
+## 0.1.0 (2026/12/13)
 
 - [#2](https://github.com/dblock/actions-tunnel/pull/2): Extracted the channel and the tunnels from bored-ci - [@dblock](https://github.com/dblock).
 - [#4](https://github.com/dblock/actions-tunnel/pull/4): Served several named services behind one gate, which raises the handshake version to 3 - [@dblock](https://github.com/dblock).
@@ -26,4 +26,3 @@
 - [#24](https://github.com/dblock/actions-tunnel/pull/24): Shortened the timeouts of the demos, the Test workflow and the actions, so that a late runner does not hold the queue - [@dblock](https://github.com/dblock).
 - [#25](https://github.com/dblock/actions-tunnel/pull/25): Made the demos run only on demand, so that they no longer hold the queue of every pull request - [@dblock](https://github.com/dblock).
 - [#26](https://github.com/dblock/actions-tunnel/pull/26): Added a root action, so that the host action can be listed in the GitHub Marketplace - [@dblock](https://github.com/dblock).
-- Your contribution here.
